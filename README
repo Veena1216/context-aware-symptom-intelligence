@@ -1,0 +1,58 @@
+# Context-Aware Personalized Symptom Intelligence  
+## Hybrid Retrieve-Augmented Conversational Health Framework  
+
+### Project Overview  
+This project presents an AI-powered healthcare chatbot that helps users track symptoms and identify possible diseases through intelligent analysis.  
+
+The system uses a Hybrid Retrieval-Augmented Generation (RAG) and Machine Learning approach to provide accurate and context-aware health insights based on user input.
+
+---
+
+### Features  
+- Context-aware symptom analysis  
+- FAISS-based similarity search  
+- Hybrid RAG and Machine Learning model  
+- Conversational chatbot interface  
+- Real-time disease prediction  
+- Secure storage of user interactions  
+- Personalized symptom tracking  
+
+---
+
+### System Workflow  
+User Input → Symptom Analysis → FAISS Retrieval → RAG Model → Disease Prediction → Response → Data Storage  
+
+---
+
+### Technologies Used  
+- Python  
+- Django  
+- FAISS  
+- Machine Learning  
+- Transformers (RAG Model)  
+- HTML, CSS  
+- SQLite / MySQL  
+
+---
+
+### How It Works  
+1. User enters symptoms through the chatbot  
+2. The system retrieves relevant data using FAISS  
+3. The RAG model generates a contextual response  
+4. The Machine Learning model predicts possible diseases  
+5. Results are displayed and stored for future tracking  
+
+---
+
+### Project Files  
+- manage.py – Main Django entry file  
+- db.sqlite3 – Database  
+- requirements.txt – Dependencies  
+- run.bat – Run script  
+- Dataset and database files  
+
+---
+
+### Run the Project  
+```bash
+python manage.py runserver
