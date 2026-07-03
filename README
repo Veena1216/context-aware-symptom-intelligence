@@ -1,58 +1,43 @@
-# Context-Aware Personalized Symptom Intelligence  
-## Hybrid Retrieve-Augmented Conversational Health Framework  
+# Context-Aware Personalized Symptom Intelligence Using a Hybrid Retrieve-Augmented Conversational Health Framework
 
-### Project Overview  
-This project presents an AI-powered healthcare chatbot that helps users track symptoms and identify possible diseases through intelligent analysis.  
-
-The system uses a Hybrid Retrieval-Augmented Generation (RAG) and Machine Learning approach to provide accurate and context-aware health insights based on user input.
+An automated AI-driven conversational health solution that combines a Retrieval-Augmented Generation (RAG) framework, dense vector similarity search, and ensemble machine learning classifiers to deliver precise, context-aware preliminary health guidance.
 
 ---
 
-### Features  
-- Context-aware symptom analysis  
-- FAISS-based similarity search  
-- Hybrid RAG and Machine Learning model  
-- Conversational chatbot interface  
-- Real-time disease prediction  
-- Secure storage of user interactions  
-- Personalized symptom tracking  
+## 🚀 Key Framework Features
+* **Automated Semantic Analysis:** Uses a `Sequence-NQ Transformer` model to convert unstructured natural language user inputs into dense vector representations, processing semantic multi-symptom relationships instead of rigid keywords.
+* **FAISS Sub-Linear Clustering:** Utilizes Facebook AI Similarity Search (FAISS) with a Flat L2 index matrix configuration to run efficient nearest-neighbor matching across high-dimensional vector entries.
+* **Ensemble Classification Layer:** Integrates a multi-class `Random Forest` algorithm to minimize classification errors and over-fitting by evaluating symptom patterns through layered decision trees.
+* **Traceable Monitoring Ledger:** Automatically archives historical interactions (Username, Symptoms Text, Predicted Advice, and Timestamps) into a centralized relational logging cluster (`log` table) to support long-term tracking.
+* **Robust Web Architecture:** Developed on a decoupled Model-View-Template layout utilizing a secure Django backend paired with an interactive frontend (HTML/CSS/JS Bootstrap chat interface)[cite: 8].
 
 ---
 
-### System Workflow  
-User Input → Symptom Analysis → FAISS Retrieval → RAG Model → Disease Prediction → Response → Data Storage  
+## 🛠️ Project Stack Requirements
+### Hardware Benchmarks
+* **Processor:** Intel Core i3 (Minimum Requirement)[cite: 8]
+* **RAM Memory Allocation:** 4 GB (Minimum Requirement)[cite: 8]
+* **Local Disk Storage:** 512 GB Storage Pool[cite: 8]
+
+### Software Ecosystem
+* **Operating System Environment:** Windows 10 (Minimum)[cite: 8]
+* **Core Run Language:** Python (v3.7.0)[cite: 8]
+* **Main Framework Engine:** Django Framework[cite: 8]
+* **Relational Persistence Adapter:** PyMySQL / MySQL Server[cite: 8]
+* **User View Layer:** HTML5, CSS3, JavaScript Modules[cite: 8]
 
 ---
 
-### Technologies Used  
-- Python  
-- Django  
-- FAISS  
-- Machine Learning  
-- Transformers (RAG Model)  
-- HTML, CSS  
-- SQLite / MySQL  
-
----
-
-### How It Works  
-1. User enters symptoms through the chatbot  
-2. The system retrieves relevant data using FAISS  
-3. The RAG model generates a contextual response  
-4. The Machine Learning model predicts possible diseases  
-5. Results are displayed and stored for future tracking  
-
----
-
-### Project Files  
-- manage.py – Main Django entry file  
-- db.sqlite3 – Database  
-- requirements.txt – Dependencies  
-- run.bat – Run script  
-- Dataset and database files  
-
----
-
-### Run the Project  
-```bash
-python manage.py runserver
+## 📁 Repository Blueprint
+```text
+context-aware-symptom-intelligence/
+├── Dataset/
+│   └── Symptom2Disease.csv       # Sourced classification dataset containing symptom fields[cite: 8]
+├── model/
+│   ├── faiss.pckl                # Serialized Flat L2 FAISS index registry[cite: 8]
+│   └── Y.npy                     # Compiled classification target mappings[cite: 8]
+├── Symptoms/                     # Global Django project core modules[cite: 8]
+├── templates/                    # Server-rendered web interface pages (Register, Index, Chatbot)[cite: 8]
+├── manage.py                     # Execution control interface for management tasks[cite: 8]
+├── views.py                      # Core execution matrix (Tokenizer -> FAISS search -> Classification)[cite: 8]
+└── run.bat                       # Startup Windows execution batch file wrapper[cite: 8]
